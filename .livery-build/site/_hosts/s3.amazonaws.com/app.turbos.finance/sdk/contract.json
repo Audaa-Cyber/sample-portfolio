@@ -1,0 +1,112 @@
+{
+  "devnet": {
+    "contract": {
+      "PackageId": "0xe9aaec17ac5bc871f47429321e5359d9ecf19159bccd1686f707cd84b25693d3",
+      "PackageIdOriginal": "0x3526c88f5304c78fb93ed1cc1961d56b8517108550c9938b8a5a0e6c90fbe2a5",
+      "PoolConfig": "0x2041acff5d98b1892ac5be1faa075936a05f64922657dc94c374c43ce2291a8d",
+      "Positions": "0x8d916e3eaa3a5ce2949a4d845ec8082f7d46768ffd4c15984c32b3c5f4cabf22",
+      "PoolFactoryAdminCap": "0xee7320d79bca3676878095e57e846bf574949071cce37a23cca72617062b7f08",
+      "Versioned": "0x0ec5aedfc4a3a99aebd8a54b6b39df34b7696ada57008c35f69d6b4bb346b5c4",
+      "PoolTableId": "0xe31734fc347e8a1b1e464acb97084077f67d75ff872efeb41b170eadf2713fab",
+      "VaultOriginPackageId": "0xa98797651a7e05e994e616ee744f74bc1f90e3d4fa56037551995e3127f7f399",
+      "VaultPackageId": "0x332ae6aa47a532ded0c4c9d764a494c62a24fd035635f0aa1bf2bd30f52cf1b7",
+      "VaultGlobalConfig": "0x3fdad138bf44836bc4bb4e52b13794542ffedfd50ede82b0868615e74fb6ba70",
+      "VaultRewarderManager": "0x5874334f85e0f7d953b0884c809311626f6834174b2142a60961a8e016e827fc",
+      "VaultUserTierConfig": "0x7f9d0bb8ad09caa32cde8b51ca899669ada241ffb287c5b016da8512663e6898",
+      "AclConfig": "0xf2fe5d054ac75316d072e6b9df1e3781fc1bb5440f888c60219af53830b7d50b"
+    },
+    "fee": {
+      "10bps": "0x082ef6ca8112c65a3ceff44c7dd160221ef92d18ad6c0314c95a443dffe16df3",
+      "100bps": "0x26b21a736613daa65462d13f3e79b2fe09072a596ec5b0466313df08ab217577",
+      "500bps": "0x15d883f76337c7062817eb2231dc62e291474cac4147ee47047029d7df5c7ffb",
+      "3000bps": "0xdafb286b57abcbb4bd5be7f7930587048250002d4b1f60cdf0874026a3cb4709",
+      "10000bps": "0xf7791adbed4be7a4276b1d8d5f83279a709663acc51753fe6bbcf6eb9e2a878c",
+      "20000bps": "0x4bf5fb4974bce137ae1c4b6fb6a4149eb14c7654f268be0d2b4a4a4efecd432e",
+      "2000bps": "0x55799e99561b546d84b194fd81d87aa40b1f91a86e84afb9b51b7efbc6ea2be0",
+      "2500bps": "0x73c168d6ec583288ddff9e9cd180ed8c6f0f94f5a77b37b7716bae5f62245bd1",
+      "1000bps": "0x82e9c6626655965f2b5a0b33428a193b7b367d258f0e6b9a43f66efa20ff4f29"
+    }
+  },
+  "testnet": {
+    "contract": {
+      "PackageId": "0x0f2d65e39b3c3b861156f85a1583d9fa8826e1c0cfd967ecf1390fce3c24f0ba",
+      "PackageIdOriginal": "0x3526c88f5304c78fb93ed1cc1961d56b8517108550c9938b8a5a0e6c90fbe2a5",
+      "PoolConfig": "0x2041acff5d98b1892ac5be1faa075936a05f64922657dc94c374c43ce2291a8d",
+      "Positions": "0x8d916e3eaa3a5ce2949a4d845ec8082f7d46768ffd4c15984c32b3c5f4cabf22",
+      "PoolFactoryAdminCap": "0xee7320d79bca3676878095e57e846bf574949071cce37a23cca72617062b7f08",
+      "Versioned": "0x0ec5aedfc4a3a99aebd8a54b6b39df34b7696ada57008c35f69d6b4bb346b5c4",
+      "PoolTableId": "0xe31734fc347e8a1b1e464acb97084077f67d75ff872efeb41b170eadf2713fab",
+      "VaultOriginPackageId": "0xa98797651a7e05e994e616ee744f74bc1f90e3d4fa56037551995e3127f7f399",
+      "VaultPackageId": "0x332ae6aa47a532ded0c4c9d764a494c62a24fd035635f0aa1bf2bd30f52cf1b7",
+      "VaultGlobalConfig": "0x3fdad138bf44836bc4bb4e52b13794542ffedfd50ede82b0868615e74fb6ba70",
+      "VaultRewarderManager": "0x5874334f85e0f7d953b0884c809311626f6834174b2142a60961a8e016e827fc",
+      "VaultUserTierConfig": "0x7f9d0bb8ad09caa32cde8b51ca899669ada241ffb287c5b016da8512663e6898",
+      "AclConfig": "0xf2fe5d054ac75316d072e6b9df1e3781fc1bb5440f888c60219af53830b7d50b"
+    },
+    "fee": {
+      "10bps": "0x082ef6ca8112c65a3ceff44c7dd160221ef92d18ad6c0314c95a443dffe16df3",
+      "100bps": "0x26b21a736613daa65462d13f3e79b2fe09072a596ec5b0466313df08ab217577",
+      "500bps": "0x15d883f76337c7062817eb2231dc62e291474cac4147ee47047029d7df5c7ffb",
+      "3000bps": "0xdafb286b57abcbb4bd5be7f7930587048250002d4b1f60cdf0874026a3cb4709",
+      "10000bps": "0xf7791adbed4be7a4276b1d8d5f83279a709663acc51753fe6bbcf6eb9e2a878c",
+      "20000bps": "0x4bf5fb4974bce137ae1c4b6fb6a4149eb14c7654f268be0d2b4a4a4efecd432e",
+      "2000bps": "0x55799e99561b546d84b194fd81d87aa40b1f91a86e84afb9b51b7efbc6ea2be0",
+      "2500bps": "0x73c168d6ec583288ddff9e9cd180ed8c6f0f94f5a77b37b7716bae5f62245bd1",
+      "1000bps": "0x82e9c6626655965f2b5a0b33428a193b7b367d258f0e6b9a43f66efa20ff4f29"
+    }
+  },
+  "mainnet": {
+    "contract": {
+      "PackageId": "0xa5a0c25c79e428eba04fb98b3fb2a34db45ab26d4c8faf0d7e39d66a63891e64",
+      "PackageIdOriginal": "0x91bfbc386a41afcfd9b2533058d7e915a1d3829089cc268ff4333d54d6339ca1",
+      "PoolConfig": "0xc294552b2765353bcafa7c359cd28fd6bc237662e5db8f09877558d81669170c",
+      "Positions": "0xf5762ae5ae19a2016bb233c72d9a4b2cba5a302237a82724af66292ae43ae52d",
+      "PoolFactoryAdminCap": "0x4bd4c54c84158e4ddab02ba612a84fc4b02dff3cb2ee687db0e46b5ab2f8bc5b",
+      "Versioned": "0xf1cf0e81048df168ebeb1b8030fad24b3e0b53ae827c25053fff0779c1445b6f",
+      "PoolTableId": "0x08984ed8705f44b6403705dc248896e56ab7961447820ae29be935ce0d32198b",
+      "VaultOriginPackageId": "0x0a0d6e83196f523bb0623187d789ce602d1f63b3e7baa02b580df7ff0ccd17e0",
+      "VaultPackageId": "0x0ca0dbe2da5ea7c7b0d0d0796e7918413f9328c4e4bf72e2f6bcd8bf3c993c45",
+      "VaultGlobalConfig": "0x2994c75a2ab419adfe16e143bf45ad44c3a5ccfc07c8fe8e31f7c883c8d84c2b",
+      "VaultRewarderManager": "0xd6f48ae5fb5c5b8404d6611edab042254b95f22c24499099026c8740ae73d2f8",
+      "VaultUserTierConfig": "0x338470fbb97697ce2983dabe44f53446569e250e1045041029ee31e5e923ef35",
+      "AclConfig": "0x0302b15f040b008a1bc011cd85231605299ceaac2f9699e4e826ade0a61f3fbe"
+    },
+    "fee": {
+      "10bps": "0x49dcf28ac3b5480e65bee812ad2d6e60108ab8037d5a815c3c11bbe7bc47c270",
+      "100bps": "0x18136d55969b970330e6991e0deaa713fca99f4e526152c10d5592a01d45f857",
+      "500bps": "0xdfcd1043f54fef3aa649eccd4d0b2b09a3da6c87a8a62736467b686268869365",
+      "1000bps": "0x3725d87c71b3981924cdda303e536cfe335c1cdc656c5d2cfb71b6f31296b488",
+      "1500bps": "0xd2c339cf4764232690e9b8b495deba88289c04d58af80532e4c45ae22b8b504a",
+      "2000bps": "0x5121798d1ac50ee8d5c3213c69d4955814318901070ac06a8accfba39fb30198",
+      "2500bps": "0x0dfa811ff9d86f7680f212a78b2dd886f10916383d80accf287612a0df3906a0",
+      "3000bps": "0x6bc433c8604f58272155d0c65327ae0b316f63869e5de3846f70aef4625d8c46",
+      "7500bps": "0x727f195602cfcde87c68d89e61e2bfc818b060625c3c1dcb576089f811a1daf8",
+      "10000bps": "0xd30c41ec4b4d0eb9b30b0b898c53f81cd53a9eb0f75b5d3273584cd874b2d4c4",
+      "20000bps": "0x9724fd1e579956dcaabe97399a374c7726cb96eabea2dec53a5509c41f2c1573",
+      "40000bps": "0xa4d5d72e35413a681227e7fae67f4e7547280f3a62bd7c8f988fc9fa1a54d92e"
+    }
+  },
+  "localnet": {
+    "contract": {
+      "PackageId": "0x3526c88f5304c78fb93ed1cc1961d56b8517108550c9938b8a5a0e6c90fbe2a5",
+      "PackageIdOriginal": "0x3526c88f5304c78fb93ed1cc1961d56b8517108550c9938b8a5a0e6c90fbe2a5",
+      "PoolConfig": "0x2041acff5d98b1892ac5be1faa075936a05f64922657dc94c374c43ce2291a8d",
+      "Positions": "0x8d916e3eaa3a5ce2949a4d845ec8082f7d46768ffd4c15984c32b3c5f4cabf22",
+      "PoolFactoryAdminCap": "0xee7320d79bca3676878095e57e846bf574949071cce37a23cca72617062b7f08",
+      "Versioned": "0x0ec5aedfc4a3a99aebd8a54b6b39df34b7696ada57008c35f69d6b4bb346b5c4",
+      "PoolTableId": "0xe31734fc347e8a1b1e464acb97084077f67d75ff872efeb41b170eadf2713fab",
+      "VaultOriginPackageId": "0xa98797651a7e05e994e616ee744f74bc1f90e3d4fa56037551995e3127f7f399",
+      "VaultPackageId": "0x6449cb8a574376b92a127ca717e6f851ecded102ea031b23b7daa5cea22e7d46",
+      "VaultGlobalConfig": "0x3fdad138bf44836bc4bb4e52b13794542ffedfd50ede82b0868615e74fb6ba70",
+      "VaultRewarderManager": "0x5874334f85e0f7d953b0884c809311626f6834174b2142a60961a8e016e827fc",
+      "VaultUserTierConfig": "0x7f9d0bb8ad09caa32cde8b51ca899669ada241ffb287c5b016da8512663e6898",
+      "AclConfig": "0x0"
+    },
+    "fee": {
+      "100bps": "0x26b21a736613daa65462d13f3e79b2fe09072a596ec5b0466313df08ab217577",
+      "500bps": "0x15d883f76337c7062817eb2231dc62e291474cac4147ee47047029d7df5c7ffb",
+      "3000bps": "0xdafb286b57abcbb4bd5be7f7930587048250002d4b1f60cdf0874026a3cb4709",
+      "10000bps": "0xf7791adbed4be7a4276b1d8d5f83279a709663acc51753fe6bbcf6eb9e2a878c"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+ "logo-link-2": {
+  "kind": "hover",
+  "duration": 0.48729999995231627,
+  "targets": [
+   {
+    "cls": null,
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(51, 51, 51)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(51, 51, 51)",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 0.8,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgba(0, 0, 0, 0.7)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgba(0, 0, 0, 0.7)",
+     "filter": "none",
+     "boxShadow": "none"
+    }
+   },
+   {
+    "cls": "logo-image-2",
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(51, 51, 51)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(51, 51, 51)",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": -2,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgba(0, 0, 0, 0.7)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgba(0, 0, 0, 0.7)",
+     "filter": "none",
+     "boxShadow": "none"
+    }
+   }
+  ]
+ },
+ "button-wallet-connect": {
+  "kind": "hover",
+  "duration": 0.7244000000953674,
+  "targets": [
+   {
+    "cls": null,
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(255, 255, 255)",
+     "backgroundColor": "rgb(74, 81, 109)",
+     "borderColor": "rgb(74, 81, 109)",
+     "filter": "none",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(255, 255, 255)",
+     "backgroundColor": "rgb(35, 45, 65)",
+     "borderColor": "rgb(35, 45, 65)",
+     "filter": "none",
+     "boxShadow": "rgb(200, 220, 247) 5px 5px 0px 0px"
+    }
+   }
+  ]
+ },
+ "get-lofi-button": {
+  "kind": "hover",
+  "duration": 0.8722999999523163,
+  "targets": [
+   {
+    "cls": null,
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgb(168, 184, 237)",
+     "borderColor": "rgb(26, 26, 46)",
+     "filter": "none",
+     "boxShadow": "rgba(168, 184, 237, 0.3) 0px 4px 16px 0px, rgba(0, 0, 0, 0.1) 0px 2px 8px 0px"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": -2,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgb(181, 196, 242)",
+     "borderColor": "rgb(26, 26, 46)",
+     "filter": "none",
+     "boxShadow": "rgba(168, 184, 237, 0.4) 0px 6px 24px 0px, rgba(0, 0, 0, 0.15) 0px 4px 12px 0px"
+    }
+   },
+   {
+    "cls": "icon-container",
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgba(255, 255, 255, 0.25)",
+     "borderColor": "rgba(255, 255, 255, 0.18)",
+     "filter": "none",
+     "boxShadow": "rgba(26, 26, 46, 0.1) 0px 2px 8px 0px"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgba(255, 255, 255, 0.35)",
+     "borderColor": "rgba(255, 255, 255, 0.18)",
+     "filter": "none",
+     "boxShadow": "rgba(26, 26, 46, 0.15) 0px 4px 12px 0px"
+    }
+   },
+   {
+    "cls": "swap-icon",
+    "from": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(26, 26, 46)",
+     "filter": "brightness(0.2) contrast(1.2)",
+     "boxShadow": "none"
+    },
+    "to": {
+     "opacity": 1,
+     "x": 0,
+     "y": 0,
+     "scale": 1.1,
+     "rotate": 0,
+     "color": "rgb(26, 26, 46)",
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "borderColor": "rgb(26, 26, 46)",
+     "filter": "brightness(0.2) contrast(1.2)",
+     "boxShadow": "none"
+    }
+   }
+  ]
+ }
+}

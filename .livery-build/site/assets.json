@@ -1,0 +1,911 @@
+{
+ "site": "https://lofitheyeti.com/",
+ "pages": [
+  "/"
+ ],
+ "files": [
+  {
+   "url": "https://lofitheyeti.com/",
+   "type": "text/html; charset=utf-8",
+   "bytes": 64308,
+   "copy": ".livery-build/site/index.html"
+  },
+  {
+   "url": "https://lofitheyeti.com/static/index-Bs7wne37.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 4755,
+   "copy": ".livery-build/site/static/index-Bs7wne37.js"
+  },
+  {
+   "url": "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+   "type": "text/javascript; charset=UTF-8",
+   "bytes": 13188,
+   "copy": ".livery-build/site/_hosts/ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 87533,
+   "copy": ".livery-build/site/_hosts/cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/swapiconMain.png",
+   "type": "image/png",
+   "bytes": 14901,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/yetihead_-lofi_cutout_logo.png",
+   "type": "image/png",
+   "bytes": 67814,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/wordmark_larger_webupdate.png",
+   "type": "image/png",
+   "bytes": 95500,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/661375b92a7e161501f4b5e5_dexscreener.322a5a2d.png",
+   "type": "image/png",
+   "bytes": 36688,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/menuicon.svg",
+   "type": "image/svg+xml",
+   "bytes": 494,
+   "copy": ".livery-build/site/images/menuicon.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/tiktok.png",
+   "type": "image/png",
+   "bytes": 13204,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/png-transparent-twitter-x-logo.png",
+   "type": "image/png",
+   "bytes": 14429,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/ig.png",
+   "type": "image/png",
+   "bytes": 19426,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_section2_animationcutout_car.png",
+   "type": "image/png",
+   "bytes": 107613,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/telegram.png",
+   "type": "image/png",
+   "bytes": 30279,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofiheader_footer_final.png",
+   "type": "image/png",
+   "bytes": 51542,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0004_Layer-1.png",
+   "type": "image/png",
+   "bytes": 16834,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_TopBanner_2025_cutout_toplayer.png",
+   "type": "image/png",
+   "bytes": 146643,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/BackgroundImage_TopScreen_IcePlatformsBG_webformatted_bottomlayer.jpg",
+   "type": "image/jpeg",
+   "bytes": 78581,
+   "copy": null
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/673d59bb7e3f0855aff75e44/6740ef30eeed5138fd785954_ogimage_lofi.jpg",
+   "type": "image/jpeg",
+   "bytes": 113694,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/binance-CEXlogo.png",
+   "type": "image/png",
+   "bytes": 9120,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0002_Mexcglobalsvgpng.png",
+   "type": "image/png",
+   "bytes": 23982,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/kucoin.png",
+   "type": "image/png",
+   "bytes": 10030,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0005_BingX-Logo-PNG-Vector.png",
+   "type": "image/png",
+   "bytes": 9925,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Kraken.png",
+   "type": "image/png",
+   "bytes": 32792,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0001_poloniex_logo-freelogovectors.net_.png",
+   "type": "image/png",
+   "bytes": 21377,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/CUBE.png",
+   "type": "image/png",
+   "bytes": 6501,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/CUTOUT_LOFIROCKETREPLACEMENT_LOFIPHANTOM.png",
+   "type": "image/png",
+   "bytes": 95549,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0009_Layer-1.jpg",
+   "type": "image/jpeg",
+   "bytes": 148712,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0000_Layer-10.jpg",
+   "type": "image/jpeg",
+   "bytes": 133402,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0003_LBank-new-logo-02cafbdcd.png",
+   "type": "image/png",
+   "bytes": 9014,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_CEXLogos_0000_ourbit.png",
+   "type": "image/png",
+   "bytes": 7935,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0004_Layer-6.jpg",
+   "type": "image/jpeg",
+   "bytes": 164124,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0007_Layer-3.jpg",
+   "type": "image/jpeg",
+   "bytes": 124965,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0002_Layer-8.jpg",
+   "type": "image/jpeg",
+   "bytes": 159208,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0008_Layer-2.jpg",
+   "type": "image/jpeg",
+   "bytes": 273146,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0001_Layer-9.jpg",
+   "type": "image/jpeg",
+   "bytes": 186578,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0005_Layer-5.jpg",
+   "type": "image/jpeg",
+   "bytes": 148766,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/photo_2024-11-21_04-22-36.jpg",
+   "type": "image/jpeg",
+   "bytes": 177396,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimeditate_V2final.jpg",
+   "type": "image/jpeg",
+   "bytes": 103887,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimovement_sectionimagereplace_cutout_LofiBraveheart.png",
+   "type": "image/png",
+   "bytes": 129023,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofi_penthouse_bling_cutout_amissionthatmatterssection.png",
+   "type": "image/png",
+   "bytes": 211920,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0001_LOFI_Wordmark_sweatshirt_back.jpg",
+   "type": "image/jpeg",
+   "bytes": 81570,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0006_Layer-4.jpg",
+   "type": "image/jpeg",
+   "bytes": 202821,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0004_lofihat_leftangleside.jpg",
+   "type": "image/jpeg",
+   "bytes": 60464,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI__PlushieToy_Final.jpg",
+   "type": "image/jpeg",
+   "bytes": 120734,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0003_Layer-7.jpg",
+   "type": "image/jpeg",
+   "bytes": 133645,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/x_icon.svg",
+   "type": "image/svg+xml",
+   "bytes": 412,
+   "copy": ".livery-build/site/images/x_icon.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofinewgear2.jpg",
+   "type": "image/jpeg",
+   "bytes": 141893,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_FleeceJacket_Final.jpg",
+   "type": "image/jpeg",
+   "bytes": 165447,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/assets/js/init-lofi.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 514,
+   "copy": ".livery-build/site/assets/js/init-lofi.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/assets/js/inline-scripts.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 547,
+   "copy": ".livery-build/site/assets/js/inline-scripts.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_SherpaBag_Final.jpg",
+   "type": "image/jpeg",
+   "bytes": 113188,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/js/webflow.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 211424,
+   "copy": ".livery-build/site/js/webflow.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/assets/js/viewport-height-fix.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 1179,
+   "copy": ".livery-build/site/assets/js/viewport-height-fix.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/css/webflow.css",
+   "type": "text/css; charset=utf-8",
+   "bytes": 38513,
+   "copy": ".livery-build/site/css/webflow.css"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0003_shirt_lofihead_back.jpg",
+   "type": "image/jpeg",
+   "bytes": 61832,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0010_Layer-11.jpg",
+   "type": "image/jpeg",
+   "bytes": 71704,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/css/normalize.css",
+   "type": "text/css; charset=utf-8",
+   "bytes": 7772,
+   "copy": ".livery-build/site/css/normalize.css"
+  },
+  {
+   "url": "https://lofitheyeti.com/fonts/Gluten-Bold.ttf",
+   "type": "font/ttf",
+   "bytes": 99684,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/fonts/Gluten-Regular.ttf",
+   "type": "font/ttf",
+   "bytes": 99540,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/fonts/Gluten-Light.ttf",
+   "type": "font/ttf",
+   "bytes": 99472,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/static/index-BeroYgeW.css",
+   "type": "text/css; charset=utf-8",
+   "bytes": 213651,
+   "copy": ".livery-build/site/static/index-BeroYgeW.css"
+  },
+  {
+   "url": "https://lofitheyeti.com/css/lofi-sui.webflow.css",
+   "type": "text/css; charset=utf-8",
+   "bytes": 119985,
+   "copy": ".livery-build/site/css/lofi-sui.webflow.css"
+  },
+  {
+   "url": "https://lofitheyeti.com/fonts/Gluten-SemiBold.ttf",
+   "type": "font/ttf",
+   "bytes": 99676,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/favicon.png",
+   "type": "image/png",
+   "bytes": 6030,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/webclip.png",
+   "type": "image/png",
+   "bytes": 89374,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/wordmark_larger_webupdate-p-500.png",
+   "type": "image/png",
+   "bytes": 25946,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_TopBanner_2025_cutout_toplayer-p-800.png",
+   "type": "image/png",
+   "bytes": 57849,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_TopBanner_2025_cutout_toplayer-p-500.png",
+   "type": "image/png",
+   "bytes": 26403,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/wordmark_larger_webupdate-p-800.png",
+   "type": "image/png",
+   "bytes": 48427,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/BackgroundImage_TopScreen_IcePlatformsBG_webformatted_bottomlayer-p-1600.jpg",
+   "type": "image/jpeg",
+   "bytes": 40660,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_TopBanner_2025_cutout_toplayer-p-1080.png",
+   "type": "image/png",
+   "bytes": 97886,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/BackgroundImage_TopScreen_IcePlatformsBG_webformatted_bottomlayer-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 8542,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/BackgroundImage_TopScreen_IcePlatformsBG_webformatted_bottomlayer-p-1080.jpg",
+   "type": "image/jpeg",
+   "bytes": 23973,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/BackgroundImage_TopScreen_IcePlatformsBG_webformatted_bottomlayer-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 15864,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0009_Layer-1-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 38992,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0009_Layer-1-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 73970,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/CUTOUT_LOFIROCKETREPLACEMENT_LOFIPHANTOM-p-500.png",
+   "type": "image/png",
+   "bytes": 65261,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0008_Layer-2-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 75761,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0002_Layer-8-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 44379,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0008_Layer-2-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 146135,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0001_Layer-9-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 53064,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_section2_animationcutout_car-p-500.png",
+   "type": "image/png",
+   "bytes": 52830,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0001_Layer-9-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 100359,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0002_Layer-8-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 81318,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0000_Layer-10-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 67418,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0000_Layer-10-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 35199,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0010_Layer-11-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 29646,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0010_Layer-11-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 57939,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0004_Layer-6-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 45658,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0004_Layer-6-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 86999,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0006_Layer-4-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 56333,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0006_Layer-4-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 106918,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0007_Layer-3-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 33035,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0007_Layer-3-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 61540,
+   "copy": null
+  },
+  {
+   "url": "https://simpleswap.io/widget/385f9130-695a-4949-a919-6cce096b4251",
+   "type": "text/html; charset=utf-8",
+   "bytes": 41860,
+   "copy": ".livery-build/site/_hosts/simpleswap.io/widget/385f9130-695a-4949-a919-6cce096b4251/index.html"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0005_Layer-5-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 73981,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0005_Layer-5-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 39187,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0003_Layer-7-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 34842,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/photo_2024-11-21_04-22-36-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 54991,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimeditate_V2final-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 42754,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/photo_2024-11-21_04-22-36-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 105157,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimovement_sectionimagereplace_cutout_LofiBraveheart-p-500.png",
+   "type": "image/png",
+   "bytes": 21945,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimovement_sectionimagereplace_cutout_LofiBraveheart-p-800.png",
+   "type": "image/png",
+   "bytes": 45994,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofi_penthouse_bling_cutout_amissionthatmatterssection-p-500.png",
+   "type": "image/png",
+   "bytes": 57929,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofi_penthouse_bling_cutout_amissionthatmatterssection-p-800.png",
+   "type": "image/png",
+   "bytes": 134549,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimovement_sectionimagereplace_cutout_LofiBraveheart-p-1080.png",
+   "type": "image/png",
+   "bytes": 79258,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofinewgear2-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 42091,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/imagescroll_v2_0003_Layer-7-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 65739,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofinewgear2-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 84899,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofinewgear2-p-1080.jpg",
+   "type": "image/jpeg",
+   "bytes": 130923,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0001_LOFI_Wordmark_sweatshirt_back-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 21498,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_FleeceJacket_Final-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 29800,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_FleeceJacket_Final-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 71621,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_SherpaBag_Final-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 19445,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0004_lofihat_leftangleside-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 13329,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI__PlushieToy_Final-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 21212,
+   "copy": null
+  },
+  {
+   "url": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg",
+   "type": "image/svg+xml",
+   "bytes": 421,
+   "copy": ".livery-build/site/_hosts/d3e54v103j8qbb.cloudfront.net/img/webflow-badge-icon-d2.89e12c322e.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI_SherpaBag_Final-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 42993,
+   "copy": null
+  },
+  {
+   "url": "https://d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg",
+   "type": "image/svg+xml",
+   "bytes": 9912,
+   "copy": ".livery-build/site/_hosts/d3e54v103j8qbb.cloudfront.net/img/webflow-badge-text-d2.c82cec3b78.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/background_section2_Lofi_car_reverse2.jpg",
+   "type": "image/jpeg",
+   "bytes": 132750,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/tokenomics_bg_new2025_v2.jpg",
+   "type": "image/jpeg",
+   "bytes": 191507,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/lofimovementsection_imagereplace_2025_BG.jpg",
+   "type": "image/jpeg",
+   "bytes": 322380,
+   "copy": null
+  },
+  {
+   "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+   "type": "application/javascript; charset=UTF-8",
+   "bytes": 86968,
+   "copy": ".livery-build/site/_hosts/challenges.cloudflare.com/turnstile/v0/api.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/LOFI__PlushieToy_Final-p-800.jpg",
+   "type": "image/jpeg",
+   "bytes": 46306,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Lofi_merch_0003_shirt_lofihead_back-p-500.jpg",
+   "type": "image/jpeg",
+   "bytes": 14166,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/static/boot-3etUfk5i.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 703773,
+   "copy": ".livery-build/site/static/boot-3etUfk5i.js"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/cliffside_fullbg.jpg",
+   "type": "image/jpeg",
+   "bytes": 161781,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/fonts/Gluten-ExtraLight.ttf",
+   "type": "font/ttf",
+   "bytes": 99368,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/pattern-grey.svg",
+   "type": "image/svg+xml",
+   "bytes": 326,
+   "copy": ".livery-build/site/images/pattern-grey.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/arrow-link-white.svg",
+   "type": "image/svg+xml",
+   "bytes": 230,
+   "copy": ".livery-build/site/images/arrow-link-white.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/fullscreen_cyberpunkBG_v2.jpg",
+   "type": "image/jpeg",
+   "bytes": 221823,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/dexscreener_1dexscreener.png",
+   "type": "image/png",
+   "bytes": 10924,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/birdeyefinal_1birdeyefinal.png",
+   "type": "image/png",
+   "bytes": 12474,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/solscan_1solscan.png",
+   "type": "image/png",
+   "bytes": 3330,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/dextools_1dextools.webp",
+   "type": "image/webp",
+   "bytes": 3054,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/xlogoFINAL_1xlogoFINAL.png",
+   "type": "image/png",
+   "bytes": 7391,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/tokenomics_bg_new2025_v2_Mobile.jpg",
+   "type": "image/jpeg",
+   "bytes": 67863,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/_TopHeroSizingJazzMainVector.svg",
+   "type": "image/svg+xml",
+   "bytes": 164313,
+   "copy": ".livery-build/site/images/_TopHeroSizingJazzMainVector.svg"
+  },
+  {
+   "url": "https://static.okx.com/cdn/assets/imgs/247/58E63FEA47A2B7D7.png",
+   "type": "image/png",
+   "bytes": 1481,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/placeholder.jpg",
+   "type": "image/jpeg",
+   "bytes": 90408,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/course-thumbnail.jpg",
+   "type": "image/jpeg",
+   "bytes": 140968,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/Rectangle-4.svg",
+   "type": "image/svg+xml",
+   "bytes": 1369663,
+   "copy": ".livery-build/site/images/Rectangle-4.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/images/jazz_webclip.png",
+   "type": "image/png",
+   "bytes": 79973,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/tokenomics_bg_new2025.jpg",
+   "type": "image/jpeg",
+   "bytes": 183959,
+   "copy": null
+  },
+  {
+   "url": "https://lofitheyeti.com/images/telegram_1telegram.webp",
+   "type": "image/webp",
+   "bytes": 3584,
+   "copy": null
+  },
+  {
+   "url": "https://cdn.prod.website-files.com/6425f546844727ce5fb9e5ab/67dafa76ba6407a8a47612c9_phantom-app-icon-drkprpl.svg",
+   "type": "image/svg+xml",
+   "bytes": 1139,
+   "copy": ".livery-build/site/_hosts/cdn.prod.website-files.com/6425f546844727ce5fb9e5ab/67dafa76ba6407a8a47612c9_phantom-app-icon-drkprpl.svg"
+  },
+  {
+   "url": "https://lofitheyeti.com/static/SwapModal-sDHdTHuw.js",
+   "type": "application/javascript; charset=utf-8",
+   "bytes": 244188,
+   "copy": ".livery-build/site/static/SwapModal-sDHdTHuw.js"
+  },
+  {
+   "url": "https://assets.coingecko.com/coins/images/26375/small/sui_asset.jpeg",
+   "type": "image/jpeg",
+   "bytes": 1438,
+   "copy": null
+  },
+  {
+   "url": "https://s3.amazonaws.com/app.turbos.finance/sdk/contract.json",
+   "type": "application/json",
+   "bytes": 8032,
+   "copy": ".livery-build/site/_hosts/s3.amazonaws.com/app.turbos.finance/sdk/contract.json"
+  }
+ ],
+ "failed": [
+  "https://img.tradeport.gg/?url=https%3A%2F%2Fwalrus.tusky.io%2F8Ju3b0UARYOjIiZXNfHMqTdp655fqfnT-pu-VtQwNds&profile=2dee0596-42f7-46e7-a197-d40da2991c22&mime-type=image"
+ ]
+}
