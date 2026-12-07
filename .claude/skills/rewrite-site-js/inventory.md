@@ -2,9 +2,7 @@
 
 Everything https://lofitheyeti.com/ runs that is the site's own code (libraries such as GSAP,
 jQuery or Lenis and analytics are left out: use their npm packages, and don't
-rebuild tracking). The readable copies are in `.livery-build/handoff/original/`; none of
-them runs in this project. Rebuild what each one does, in this order: scripts that
-touch the page first, smallest first; code nothing on the page refers to last.
+rebuild tracking). The readable copies are in `.livery-build/handoff/original/`; they are reference material, not loaded by the app. Required page behavior is reconstructed in `components/interactions/PageMotion.tsx` and `app/globals.css`; separate third-party and hosted-dapp bundles are intentionally not copied into the static page.
 
 Classes and ids are read from each script's code and kept only when the page's
 markup has them, so they are what the rebuilt version has to find. "Switches"
@@ -17,16 +15,16 @@ Keep the **Status** column up to date as you work: `todo`, `rebuilt in <file>`,
 
 | # | Script | From | Lines | Libraries | Draws with | Used in | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | `assets/js/inline-scripts.js` | a file of the site | 14 | - | - | `page.tsx` | todo |
-| 2 | `assets/js/viewport-height-fix.js` | a file of the site | 42 | - | - | - | todo |
-| 3 | `external/ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js` | a file from ajax.googleapis.com | 950 | - | - | - | todo |
-| 4 | `external/challenges.cloudflare.com/turnstile/v0/api.js` | a file from challenges.cloudflare.com | 5106 | jQuery | - | `page.tsx`, `ModalSection10.tsx`, `ModalSection15.tsx`, `Footer.tsx` +2 | todo |
-| 5 | `js/webflow.js` | a file of the site | 14307 | jQuery, Webflow | - | `page.tsx`, `HeroSection.tsx`, `HomeNavSection.tsx`, `MerchSection.tsx` +8 | todo |
-| 6 | `static/SwapModal-sDHdTHuw.js` | a file of the site | 16321 | - | - | - | todo |
-| 7 | `static/boot-3etUfk5i.js` | a file of the site | 16881 | - | - | `page.tsx`, `Navigation2.tsx`, `NavigationItems2.tsx` | todo |
-| 8 | `inline-1.js` | inline script 1 on the page | 1 | - | - | - | todo |
-| 9 | `assets/js/init-lofi.js` | a file of the site | 15 | - | - | - | todo |
-| 10 | `static/index-Bs7wne37.js` | a file of the site | 269 | - | - | - | todo |
+| 1 | `assets/js/inline-scripts.js` | a file of the site | 14 | - | - | `page.tsx` | rebuilt in `components/interactions/PageMotion.tsx` |
+| 2 | `assets/js/viewport-height-fix.js` | a file of the site | 42 | - | - | - | rebuilt in `components/interactions/PageMotion.tsx` |
+| 3 | `external/ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js` | a file from ajax.googleapis.com | 950 | - | - | - | not needed (the original fonts are bundled locally; no runtime font loader) |
+| 4 | `external/challenges.cloudflare.com/turnstile/v0/api.js` | a file from challenges.cloudflare.com | 5106 | jQuery | - | `page.tsx`, `ModalSection10.tsx`, `ModalSection15.tsx`, `Footer.tsx` +2 | not needed (third-party challenge runtime; no Turnstile widget exists in the exported page) |
+| 5 | `js/webflow.js` | a file of the site | 14307 | jQuery, Webflow | - | `page.tsx`, `HeroSection.tsx`, `HomeNavSection.tsx`, `MerchSection.tsx` +8 | rebuilt in `components/interactions/PageMotion.tsx` and `app/globals.css` (hero exit, car, rocket, cutout parallax, gallery, lazy exchange images, modal, responsive nav) |
+| 6 | `static/SwapModal-sDHdTHuw.js` | a file of the site | 16321 | - | - | - | not needed (the swap app is a separate hosted dapp, not an exported page section) |
+| 7 | `static/boot-3etUfk5i.js` | a file of the site | 16881 | - | - | `page.tsx`, `Navigation2.tsx`, `NavigationItems2.tsx` | not needed (embedded wallet modal replaced by the existing hosted dapp link; mobile navigation rebuilt locally) |
+| 8 | `inline-1.js` | inline script 1 on the page | 1 | - | - | - | not needed (Object.hasOwn is available in supported browsers) |
+| 9 | `assets/js/init-lofi.js` | a file of the site | 15 | - | - | - | not needed (Webflow touch detection and runtime font bootstrap are not used) |
+| 10 | `static/index-Bs7wne37.js` | a file of the site | 269 | - | - | - | not needed (module loader belonged to the removed embedded dapp bundle) |
 
 ## 1. assets/js/inline-scripts.js
 

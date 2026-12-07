@@ -70,9 +70,8 @@ export default function Navigation2() {
           </button>
           <a
             id="btn-wallet-connect"
-            href="#"
+            href="https://mysticyetissui.lofitheyeti.com/"
             role="button"
-            data-lofi-open="wallet"
             className="button-wallet-connect max-w-full inline-block [border:2px_solid_var(--blue-accent-darkest)] bg-[color:var(--blue-accent-darkest)] text-[color:var(--primary-light)] rounded-[5px] pt-3 pr-5 pb-2.5 pl-5 [font-family:'Gluten',_'Impact',_'Arial_Black',_sans-serif]! text-[length:1rem] font-[700] no-underline [transition:all_.35s] [vertical-align:middle] ml-0 hover:border-[color:var(--darkprimary)] hover:bg-[color:var(--darkprimary)] hover:shadow-[5px_5px_0_0_var(--mid-accent-1)] hover:text-[color:var(--primary-light)] max-[992px]:py-3 max-[992px]:px-5 max-[768px]:py-3 max-[768px]:px-4.5 max-[768px]:text-[length:1.8rem] max-[768px]:leading-[2.2rem] max-[480px]:pt-[7px] max-[480px]:pr-[7px] max-[480px]:pb-[5px] max-[480px]:pl-[7px]"
           >
             <div className="buttontext leading-[1.25rem] [font-family:'Gluten',_'Impact',_'Arial_Black',_sans-serif]! max-[768px]:text-[length:.85rem] max-[768px]:leading-[1rem] max-[480px]:text-center max-[480px]:text-[length:.75rem]">

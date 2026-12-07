@@ -1,3 +1,4 @@
+import PageMotion from "@/components/interactions/PageMotion";
 import Navigation2 from "@/components/layout/Navigation2";
 import AboutScrollSection from "@/components/home/AboutScrollSection";
 import HeroSection from "@/components/home/HeroSection";
@@ -13,6 +14,7 @@ import ModalSection15 from "@/components/home/ModalSection15";
 export default function Home() {
   return (
     <>
+      <PageMotion />
       <div
         id="hero"
         className="overlay overflow-hidden inset-[0%] z-[9999999] opacity-[.5] pointer-events-none! [mix-blend-mode:overlay] bg-[color:#fff0] [background-repeat:repeat] [background-size:auto] flex-col flex-nowrap justify-center items-center w-full max-w-full h-full min-h-auto flex fixed min-[1440px]:max-w-full min-[1440px]:opacity-[.4] min-[1440px]:w-full min-[1440px]:h-full min-[1440px]:fixed"

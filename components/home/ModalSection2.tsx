@@ -98,9 +98,7 @@ export default function ModalSection2() {
             }
           >
             <img
-              src={
-                "https://img.tradeport.gg/?url=https%3A%2F%2Fwalrus.tusky.io%2F8Ju3b0UARYOjIiZXNfHMqTdp655fqfnT-pu-VtQwNds&profile=2dee0596-42f7-46e7-a197-d40da2991c22&mime-type=image"
-              }
+              src="/home/yetihead-lofi-cutout-logo.png"
               alt="Mystic Yeti #1"
               style={{ width: "100%", height: "auto", display: "block" } as React.CSSProperties}
               className="[font-family:'Gluten',_'Impact',_'Arial_Black',_sans-serif]!"
@@ -121,9 +119,7 @@ export default function ModalSection2() {
             }
           >
             <img
-              src={
-                "https://img.tradeport.gg/?url=https%3A%2F%2Fwalrus.tusky.io%2F86mVGLI1Kv1_2URt4_ZFHq88lJw_eew2KUjjKpLJ1s0&profile=2dee0596-42f7-46e7-a197-d40da2991c22&mime-type=image"
-              }
+              src="/home/yetihead-lofi-cutout-logo.png"
               alt="Mystic Yeti #2"
               style={{ width: "100%", height: "auto", display: "block" } as React.CSSProperties}
               className="[font-family:'Gluten',_'Impact',_'Arial_Black',_sans-serif]!"
@@ -144,9 +140,7 @@ export default function ModalSection2() {
             }
           >
             <img
-              src={
-                "https://img.tradeport.gg/?url=https%3A%2F%2Fwalrus.tusky.io%2FK_GL68vp4dnh_ZNRg8tLKuCdrveaJ24iNw5x1nlM0Eo&profile=2dee0596-42f7-46e7-a197-d40da2991c22&mime-type=image"
-              }
+              src="/home/yetihead-lofi-cutout-logo.png"
               alt="Mystic Yeti #3"
               style={{ width: "100%", height: "auto", display: "block" } as React.CSSProperties}
               className="[font-family:'Gluten',_'Impact',_'Arial_Black',_sans-serif]!"

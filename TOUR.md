@@ -72,3 +72,18 @@ What those scripts actually do on the live page (durations, easings, start and e
 - [`.livery-build/handoff/`](<.livery-build/handoff/>): the site's own scripts made readable, and its HTML as the server sends it.
 - [`.livery-build/site/assets.json`](<.livery-build/site/assets.json>): every file the page loads, with its size.
 - [`AGENTS.md`](<AGENTS.md>): how to finish the project with Claude Code (or any coding agent).
+
+
+## Motion and layout restoration
+
+The original Webflow files remain reference material only. Their page-facing behavior is rebuilt in the app instead of loading the original runtime.
+
+- `components/interactions/PageMotion.tsx` restores the hero exit fade/blur, car scroll path, rocket entrance, cliffside/yeti parallax, viewport-height handling, mobile navigation, disclaimers dialog, lazy exchange logos, and hosted swap fallback.
+- `app/globals.css` restores the recorded logo, wordmark, social, rocket, and gallery motion. The gallery's two columns use the original opposing 25-second phases, and the exchange cards start as compact placeholders before loading their local logos on entry.
+- Scroll-triggered rocket and gallery motion only runs while those sections are visible. Reduced-motion preferences are respected.
+- Responsive layout fixes restore the exchange grid span, compact secondary exchange logos on mobile, tokenomics card width, and original section spacing.
+
+Validation performed:
+- `npm run build` passes.
+- `npx tsc --noEmit` passes.
+- Measured document height: 390px viewport, local 12,310px vs original 12,322px; 1024px viewport, local 12,340px vs original 12,327px.
